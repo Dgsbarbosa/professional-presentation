@@ -10,8 +10,8 @@ import {
   Layers3,
 } from "lucide-react";
 
-import Header from "@/src/components/header";
-import Footer from "@/src/components/footer";
+import Header from "@/src/components/layout/header";
+import Footer from "@/src/components/layout/footer";
 import { dictionary } from "@/src//lib/i18n";
 
 export default async function HomePage({
